@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local configuration and editor-generated files
+.env
+.env.*
+!.env.example
+/.github/modernize/
+
+# Retired character artwork kept locally for reference
+/character.gif
+/assets/sprites/
+/assets/pixel_water_buddy_*.png
+/assets/walk_left.gif
+/assets/walk_right.gif
+/assets/idle.gif
+/assets/happy.gif
+/assets/sad.gif
+
+# Reproducible video export
+/media/WaterBuddy-toast.mp4

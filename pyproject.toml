@@ -1,0 +1,29 @@
+[project]
+name = "water-reminder"
+version = "0.1.0"
+description = "Windows desktop hydration reminders with WaterBuddy"
+readme = "README.md"
+authors = [
+    { name = "Kothem Naga Durga Rao", email = "kothemnagadurgarao@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyqt6>=6.11.0",
+]
+
+[project.scripts]
+water-reminder = "water_reminder:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+artwork = [
+    "numpy>=2.5.4",
+    "opencv-python>=5.0.0.93",
+    "pillow>=12.3.0",
+]
+dev = [
+    "pyinstaller>=6.22.3",
+]
